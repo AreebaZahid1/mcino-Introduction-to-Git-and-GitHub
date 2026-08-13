@@ -1,0 +1,4 @@
+DELL@DESKTOP-J9UT75U MINGW64 ~/Desktop/mcino-Introduction-to-Git-and-GitHub (bug-fix-typo)
+$ git branch -vv
+* bug-fix-typo ac72934 [origin/bug-fix-typo] Fix typo in README
+  main         ac72934 [origin/main: ahead 1] Fix typo in README
