@@ -1,0 +1,11 @@
+DELL@DESKTOP-J9UT75U MINGW64 ~/Desktop/mcino-Introduction-to-Git-and-GitHub (bug-fix-typo)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+DELL@DESKTOP-J9UT75U MINGW64 ~/Desktop/mcino-Introduction-to-Git-and-GitHub (main)
+$ git merge bug-fix-typo
+Updating 5fc0af8..ac72934
+Fast-forward
+ README.md | 4 ++++
+ 1 file changed, 4 insertions(+)
